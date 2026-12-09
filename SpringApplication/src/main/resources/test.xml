@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+			
+
+   <beans>  
+   <bean id = "e" class = "org.spring.Q1Employee">
+     <property name="id" value="1"/>
+     <property name="name" value="ABC"/>
+     <property name="sal" value="10000"/>
+   </bean>
+
+	<bean id = "s" class = "org.spring.Q2Student">
+	<property name="id" value="1"/>
+	<property name="sname" value="Leena"/>
+	<property name="cname" value="computer"/>
+	<property name="email" value="leena@"/>
+	<property name="mob_no" value="258"/>
+	</bean>
+	
+	<bean id = "emp" class = "org.spring.Q3EmployeeSystem">
+	    <property name="empid" value = "501"/>
+		<property name="empName" value = "Amit Sharma"/>
+		<property name="dept" value = "IT"/>
+		<property name="design" value = "Software Developer"/>
+		<property name="salary" value = "45000"/>
+	</bean>
+	
+	<bean id = "p" class = "org.spring.Q4Product">
+		<property name= "id" value = "201"/>
+		<property name= "name" value = "Laptop"/>
+		<property name= "brandName" value = "Dell"/>
+		<property name= "price" value = "55000"/>
+		<property name= "quantity" value = "2"/>
+	</bean>
+	
+	<bean id="b" class = "org.spring.Q5BankAccount">
+		<property name="accNum" value = "123456789"/>
+		<property name="name" value = "priya deshmukh"/>
+		<property name="bankName" value = "SBI"/>
+		<property name="accType" value = "Savings"/>
+		<property name="balance" value ="25000"/>
+	</bean>
+	
+	<bean id="c" class ="org.spring.Q6Course">
+		<property name= "id" value ="301"/>
+		<property name= "cname" value ="Java Full Stack"/>
+		<property name= "trainerName" value ="Giri Sir"/>
+		<property name= "duration" value ="6 Months"/>
+		<property name= "fees" value ="30000"/>
+	</bean>
+ </beans>
+		
