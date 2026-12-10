@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+			"https://www.springframework.org/dtd/spring-beans-2.0.dtd">
+			
+<beans>
+	<bean id="p" class="org.ObjectDependency.Q2Patient">
+		<constructor-arg type="int" value="201" index="0"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="Amit Patil" index="1"></constructor-arg>
+		<constructor-arg type="int" value="35" index="2"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="Male" index="3"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="9876543210" index="4"></constructor-arg>
+	</bean>
+
+	<bean id="d" class="org.ObjectDependency.Q2Doctor">
+		<constructor-arg type="int" value="501" index="0"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="Dr. Sneha Kulkarni" index="1"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="Cardiologist" index="2"></constructor-arg>
+		<constructor-arg type="double" value="800.0" index="3"></constructor-arg>
+	</bean>
+	
+	<bean id="a" class="org.ObjectDependency.Q2Appointment">
+		<constructor-arg type="int" value="1001" index="0"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="10-12-2026" index="1"></constructor-arg>
+		<constructor-arg type="java.lang.String" value="11:30 AM" index="2"></constructor-arg>
+		<constructor-arg index="3" ref="p"></constructor-arg>
+		<constructor-arg index="4" ref="d"></constructor-arg>
+	</bean>
+</beans>
+

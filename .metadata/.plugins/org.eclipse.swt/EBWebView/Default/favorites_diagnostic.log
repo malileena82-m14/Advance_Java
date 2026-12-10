@@ -366,3 +366,254 @@
 2026-12-09 05:33:46.903: [INFO] BookmarkModelLoaded, ids_reassigned: 0
 2026-12-09 05:33:46.903: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-09 05:33:46.903: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:35:20.739: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:41:08.658: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:41:08.658: [INFO] Profiles total count: 1
+2026-12-09 05:41:08.658: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:41:08.658: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:41:08.658: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:41:08.658: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 05:41:08.658: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 05:41:08.658: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 05:41:08.658: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:44:51.404: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:52:05.663: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:52:05.663: [INFO] Profiles total count: 1
+2026-12-09 05:52:05.663: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:52:05.663: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:52:05.664: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:52:05.664: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 05:52:05.664: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 05:52:05.664: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 05:52:05.664: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:52:06.034: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:52:30.558: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:52:30.558: [INFO] Profiles total count: 1
+2026-12-09 05:52:30.558: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:52:30.558: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:52:30.558: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:52:30.558: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 05:52:30.558: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 05:52:30.558: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 05:52:30.558: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:52:37.635: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:58:07.950: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:58:07.950: [INFO] Profiles total count: 1
+2026-12-09 05:58:07.950: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:58:07.950: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 05:58:07.950: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 05:58:07.950: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 05:58:07.950: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 05:58:07.950: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 05:58:07.950: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 05:58:58.631: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:05:34.638: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:05:34.638: [INFO] Profiles total count: 1
+2026-12-09 06:05:34.638: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:05:34.639: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:05:34.639: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:05:34.639: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:05:34.639: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:05:34.639: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:05:34.639: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:05:38.658: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:10:15.144: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:10:15.144: [INFO] Profiles total count: 1
+2026-12-09 06:10:15.144: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:10:15.144: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:10:15.144: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:10:15.144: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:10:15.144: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:10:15.144: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:10:15.144: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:10:15.324: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:16:48.861: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:16:48.861: [INFO] Profiles total count: 1
+2026-12-09 06:16:48.862: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:16:48.862: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:16:48.862: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:16:48.862: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:16:48.862: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:16:48.862: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:16:48.862: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:16:55.792: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:17:02.073: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:17:02.073: [INFO] Profiles total count: 1
+2026-12-09 06:17:02.073: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:17:02.073: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:17:02.073: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:17:02.073: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:17:02.073: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:17:02.073: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:17:02.073: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:50:58.536: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:52:49.975: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:52:49.975: [INFO] Profiles total count: 1
+2026-12-09 06:52:49.975: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:52:49.975: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:52:49.975: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:52:49.975: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:52:49.975: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:52:49.975: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:52:49.976: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:53:16.131: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 06:55:01.646: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:55:01.646: [INFO] Profiles total count: 1
+2026-12-09 06:55:01.646: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:55:01.646: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 06:55:01.646: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 06:55:01.646: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 06:55:01.646: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 06:55:01.646: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 06:55:01.646: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:02:06.193: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:02:42.976: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:02:42.976: [INFO] Profiles total count: 1
+2026-12-09 07:02:42.976: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:02:42.976: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:02:42.976: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:02:42.976: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 07:02:42.976: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 07:02:42.976: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 07:02:42.976: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:02:54.840: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:04:40.880: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:04:40.880: [INFO] Profiles total count: 1
+2026-12-09 07:04:40.880: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:04:40.880: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:04:40.880: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:04:40.880: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 07:04:40.880: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 07:04:40.880: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 07:04:40.880: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:04:41.044: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:05:02.913: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:05:02.913: [INFO] Profiles total count: 1
+2026-12-09 07:05:02.913: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:05:02.913: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:05:02.913: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:05:02.913: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 07:05:02.913: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 07:05:02.913: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 07:05:02.913: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:05:05.491: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:05:49.635: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:05:49.635: [INFO] Profiles total count: 1
+2026-12-09 07:05:49.635: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:05:49.635: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:05:49.635: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:05:49.635: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 07:05:49.635: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 07:05:49.635: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 07:05:49.635: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:05:55.188: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:11:52.211: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:11:52.211: [INFO] Profiles total count: 1
+2026-12-09 07:11:52.211: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:11:52.211: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 07:11:52.211: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 07:11:52.211: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 07:11:52.211: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 07:11:52.211: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 07:11:52.211: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 07:19:48.506: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 11:22:05.848: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:22:05.848: [INFO] Profiles total count: 1
+2026-12-09 11:22:05.848: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:22:05.848: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:22:05.848: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:22:05.848: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 11:22:05.848: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 11:22:05.848: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 11:22:05.848: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 11:22:20.508: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 11:27:02.873: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:27:02.873: [INFO] Profiles total count: 1
+2026-12-09 11:27:02.873: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:27:02.873: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:27:02.873: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:27:02.873: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 11:27:02.873: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 11:27:02.873: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 11:27:02.873: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 11:57:16.868: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 11:57:20.571: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:57:20.571: [INFO] Profiles total count: 1
+2026-12-09 11:57:20.571: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:57:20.571: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-09 11:57:20.571: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-09 11:57:20.571: [INFO] OnDoneLoading sync enabled: 0
+2026-12-09 11:57:20.571: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-09 11:57:20.571: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-09 11:57:20.571: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-09 13:14:05.785: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 05:10:34.533: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 05:10:34.533: [INFO] Profiles total count: 1
+2026-12-10 05:10:34.533: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 05:10:34.533: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 05:10:34.533: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 05:10:34.533: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 05:10:34.533: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 05:10:34.533: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 05:10:34.533: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 05:10:42.900: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 05:11:09.737: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 05:11:09.737: [INFO] Profiles total count: 1
+2026-12-10 05:11:09.737: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 05:11:09.737: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 05:11:09.737: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 05:11:09.737: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 05:11:09.737: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 05:11:09.737: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 05:11:09.737: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:11:40.726: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:14:05.645: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:14:05.645: [INFO] Profiles total count: 1
+2026-12-10 07:14:05.645: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:14:05.645: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:14:05.645: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:14:05.645: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 07:14:05.645: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 07:14:05.645: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 07:14:05.645: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:16:10.455: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:16:10.604: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:16:10.604: [INFO] Profiles total count: 1
+2026-12-10 07:16:10.604: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:16:10.604: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:16:10.604: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:16:10.604: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 07:16:10.604: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 07:16:10.604: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 07:16:10.604: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:20:29.737: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:20:29.885: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:20:29.885: [INFO] Profiles total count: 1
+2026-12-10 07:20:29.885: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:20:29.885: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:20:29.885: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:20:29.885: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 07:20:29.885: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 07:20:29.885: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 07:20:29.885: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:21:04.636: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:21:16.484: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:21:16.484: [INFO] Profiles total count: 1
+2026-12-10 07:21:16.484: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:21:16.485: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 07:21:16.485: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 07:21:16.485: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 07:21:16.485: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 07:21:16.485: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 07:21:16.485: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 07:34:02.180: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 10:37:16.202: [INFO] CurrentProfilePath: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 10:37:16.202: [INFO] Profiles total count: 1
+2026-12-10 10:37:16.202: [INFO] Profile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 10:37:16.203: [INFO] LastUsedProfileDir: E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-10 10:37:16.203: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=E:\Advance java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-09T05:35:17.679Z
+2026-12-10 10:37:16.203: [INFO] OnDoneLoading sync enabled: 0
+2026-12-10 10:37:16.203: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-10 10:37:16.203: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-10 10:37:16.203: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-10 11:47:00.288: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
