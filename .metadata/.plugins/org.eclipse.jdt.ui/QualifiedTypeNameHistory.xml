@@ -4,4 +4,6 @@
     <fullyQualifiedTypeName name="com.mysql.cj.jdbc.Driver"/>
     <fullyQualifiedTypeName name="org.ConstructorInjection.Q1Constructor"/>
     <fullyQualifiedTypeName name="org.ConstructorInjection.Q1ConstructorMainmm"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="org.springframework.context.support.ClassPathXmlApplicationContext"/>
 </qualifiedTypeNameHistroy>
