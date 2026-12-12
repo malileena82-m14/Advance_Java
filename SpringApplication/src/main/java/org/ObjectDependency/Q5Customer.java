@@ -1,10 +1,18 @@
 package org.ObjectDependency;
 
 public class Q5Customer {
-	int customerId;
-	String customerName;
-	int monthlyIncome;
-	String employmentType;
+	private int customerId;
+	private String customerName;
+	private int monthlyIncome;
+	private String employmentType;
+	
+	public Q5Customer(int customerId,String customerName,int monthlyIncome,String employmentType)
+	{
+		this.customerId = customerId;
+		this.customerName = customerName;
+		this.monthlyIncome = monthlyIncome;
+		this.employmentType = employmentType;
+	}
 	public int getCustomerId() {
 		return customerId;
 	}
